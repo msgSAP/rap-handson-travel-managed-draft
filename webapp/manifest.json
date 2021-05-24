@@ -166,7 +166,8 @@
                             "name": "sap.suite.ui.generic.template.ObjectPage",
                             "settings": {
                                 "sections": {
-                                    "to_Booking::com.sap.vocabularies.UI.v1.LineItem": {}
+                                    "to_Booking::com.sap.vocabularies.UI.v1.LineItem": {},
+                                    "to_RoomReservation::com.sap.vocabularies.UI.v1.LineItem": {}                                  
                                 }
                             }
                         },
@@ -174,6 +175,23 @@
                             "ObjectPage|to_Booking": {
                                 "navigationProperty": "to_Booking",
                                 "entitySet": "Booking",
+                                "defaultLayoutTypeIfExternalNavigation": "MidColumnFullScreen",
+                                "component": {
+                                    "name": "sap.suite.ui.generic.template.ObjectPage"
+                                },
+                                "pages": {
+                                    "ObjectPage|to_BookingSupplement": {
+                                        "navigationProperty": "to_BookingSupplement",
+                                        "entitySet": "BookingSupplement",
+                                        "component": {
+                                            "name": "sap.suite.ui.generic.template.ObjectPage"
+                                        }
+                                    }
+                                }
+                            },
+                            "ObjectPage|to_RoomReservation": {
+                                "navigationProperty": "to_RoomReservation",
+                                "entitySet": "RoomReservation",
                                 "defaultLayoutTypeIfExternalNavigation": "MidColumnFullScreen",
                                 "component": {
                                     "name": "sap.suite.ui.generic.template.ObjectPage"
